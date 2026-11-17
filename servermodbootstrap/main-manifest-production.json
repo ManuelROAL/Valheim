@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "manifestId": "manuelroal-valheim-main",
-  "revision": "0646a4194f7543cb64137e78f60beabc66ca463f66a8a00fa827637661eff25c",
-  "clientRevision": "0646a4194f7543cb64137e78f60beabc66ca463f66a8a00fa827637661eff25c",
-  "generatedAt": "2026-11-13T10:55:08Z",
+  "revision": "61fc975e7d1643b444db8a7d3e60c50a42df7c0726e8aab8292b09a2b7241d7e",
+  "clientRevision": "61fc975e7d1643b444db8a7d3e60c50a42df7c0726e8aab8292b09a2b7241d7e",
+  "generatedAt": "2026-11-17T11:47:53Z",
   "packages": [
     {
       "coordinate": "shudnal-ConditionalConfigSync-1.0.11",
@@ -106,14 +106,14 @@
       "dependencies": []
     },
     {
-      "coordinate": "Vapok-ShieldMeBruh-2.1.5",
+      "coordinate": "Vapok-ShieldMeBruh-2.1.6",
       "namespace": "Vapok",
       "packageName": "ShieldMeBruh",
-      "versionNumber": "2.1.5",
-      "downloadUrl": "https://thunderstore.io/package/download/Vapok/ShieldMeBruh/2.1.5/",
-      "fileSize": 461741,
+      "versionNumber": "2.1.6",
+      "downloadUrl": "https://thunderstore.io/package/download/Vapok/ShieldMeBruh/2.1.6/",
+      "fileSize": 461943,
       "dependencies": [
-        "denikson-BepInExPack_Valheim-5.4.2351",
+        "denikson-BepInExPack_Valheim-5.4.2360",
         "ValheimModding-Jotunn-2.30.2",
         "ValheimModding-YamlDotNet-16.3.1"
       ]
