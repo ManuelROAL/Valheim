@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "manifestId": "manuelroal-valheim-main",
-  "revision": "61fc975e7d1643b444db8a7d3e60c50a42df7c0726e8aab8292b09a2b7241d7e",
-  "clientRevision": "61fc975e7d1643b444db8a7d3e60c50a42df7c0726e8aab8292b09a2b7241d7e",
-  "generatedAt": "2026-11-17T11:47:53Z",
+  "revision": "656d726cdd56dadf28e9ccb14bf29d4d083770051793c3182711d1de4e1d1a7b",
+  "clientRevision": "656d726cdd56dadf28e9ccb14bf29d4d083770051793c3182711d1de4e1d1a7b",
+  "generatedAt": "2026-11-20T11:33:11Z",
   "packages": [
     {
       "coordinate": "shudnal-ConditionalConfigSync-1.0.11",
@@ -219,12 +219,12 @@
       ]
     },
     {
-      "coordinate": "Cartur-Carturs_Map_Pins-2.5.1",
+      "coordinate": "Cartur-Carturs_Map_Pins-2.6.1",
       "namespace": "Cartur",
       "packageName": "Carturs_Map_Pins",
-      "versionNumber": "2.5.1",
-      "downloadUrl": "https://thunderstore.io/package/download/Cartur/Carturs_Map_Pins/2.5.1/",
-      "fileSize": 999224,
+      "versionNumber": "2.6.1",
+      "downloadUrl": "https://thunderstore.io/package/download/Cartur/Carturs_Map_Pins/2.6.1/",
+      "fileSize": 1001514,
       "dependencies": [
         "denikson-BepInExPack_Valheim-5.4.2333"
       ]
