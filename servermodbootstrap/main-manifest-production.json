@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "manifestId": "manuelroal-valheim-main",
-  "revision": "46a6e19e0e6ec08a0f3bcbe52be08bdcba24fb4d8bf16b6d5ef1af715694a414",
-  "clientRevision": "46a6e19e0e6ec08a0f3bcbe52be08bdcba24fb4d8bf16b6d5ef1af715694a414",
-  "generatedAt": "2026-11-23T12:31:06Z",
+  "revision": "52b8f2d8479e544628088ba0bc0ecd7e8cafbd320b988dc0dc016d95bf7f29ee",
+  "clientRevision": "52b8f2d8479e544628088ba0bc0ecd7e8cafbd320b988dc0dc016d95bf7f29ee",
+  "generatedAt": "2026-11-25T12:48:15Z",
   "packages": [
     {
       "coordinate": "shudnal-ConditionalConfigSync-1.0.11",
@@ -119,14 +119,14 @@
       ]
     },
     {
-      "coordinate": "JereKuusela-Server_devcommands-1.116.0",
+      "coordinate": "JereKuusela-Server_devcommands-1.117.0",
       "namespace": "JereKuusela",
       "packageName": "Server_devcommands",
-      "versionNumber": "1.116.0",
-      "downloadUrl": "https://thunderstore.io/package/download/JereKuusela/Server_devcommands/1.116.0/",
-      "fileSize": 318016,
+      "versionNumber": "1.117.0",
+      "downloadUrl": "https://thunderstore.io/package/download/JereKuusela/Server_devcommands/1.117.0/",
+      "fileSize": 321322,
       "dependencies": [
-        "denikson-BepInExPack_Valheim-5.4.2351"
+        "denikson-BepInExPack_Valheim-5.4.2360"
       ]
     },
     {
