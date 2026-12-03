@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "manifestId": "manuelroal-valheim-main",
-  "revision": "a32bc00ba7cdb444679249d2cc5191dbee077e7f65eb61a15615b882ef409eda",
-  "clientRevision": "a32bc00ba7cdb444679249d2cc5191dbee077e7f65eb61a15615b882ef409eda",
-  "generatedAt": "2026-11-26T12:26:28Z",
+  "revision": "73c48cfc1f02cca5889d875f1bb504fd02e344e7258419e85e62646ce52c2486",
+  "clientRevision": "73c48cfc1f02cca5889d875f1bb504fd02e344e7258419e85e62646ce52c2486",
+  "generatedAt": "2026-12-03T02:09:02Z",
   "packages": [
     {
       "coordinate": "shudnal-ConditionalConfigSync-1.0.11",
@@ -85,15 +85,15 @@
       ]
     },
     {
-      "coordinate": "RandyKnapp-EquipmentAndQuickSlots-3.2.1",
+      "coordinate": "RandyKnapp-EquipmentAndQuickSlots-3.2.2",
       "namespace": "RandyKnapp",
       "packageName": "EquipmentAndQuickSlots",
-      "versionNumber": "3.2.1",
-      "downloadUrl": "https://thunderstore.io/package/download/RandyKnapp/EquipmentAndQuickSlots/3.2.1/",
-      "fileSize": 494479,
+      "versionNumber": "3.2.2",
+      "downloadUrl": "https://thunderstore.io/package/download/RandyKnapp/EquipmentAndQuickSlots/3.2.2/",
+      "fileSize": 494754,
       "dependencies": [
         "denikson-BepInExPack_Valheim-5.4.2360",
-        "ValheimModding-Jotunn-2.30.2"
+        "ValheimModding-Jotunn-2.30.3"
       ]
     },
     {
@@ -106,15 +106,15 @@
       "dependencies": []
     },
     {
-      "coordinate": "Vapok-ShieldMeBruh-2.1.7",
+      "coordinate": "Vapok-ShieldMeBruh-2.1.9",
       "namespace": "Vapok",
       "packageName": "ShieldMeBruh",
-      "versionNumber": "2.1.7",
-      "downloadUrl": "https://thunderstore.io/package/download/Vapok/ShieldMeBruh/2.1.7/",
-      "fileSize": 461959,
+      "versionNumber": "2.1.9",
+      "downloadUrl": "https://thunderstore.io/package/download/Vapok/ShieldMeBruh/2.1.9/",
+      "fileSize": 461958,
       "dependencies": [
         "denikson-BepInExPack_Valheim-5.4.2360",
-        "ValheimModding-Jotunn-2.30.2",
+        "ValheimModding-Jotunn-2.30.3",
         "ValheimModding-YamlDotNet-16.3.1"
       ]
     },
