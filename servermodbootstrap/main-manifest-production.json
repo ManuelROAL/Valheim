@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "manifestId": "manuelroal-valheim-main",
-  "revision": "73c48cfc1f02cca5889d875f1bb504fd02e344e7258419e85e62646ce52c2486",
-  "clientRevision": "73c48cfc1f02cca5889d875f1bb504fd02e344e7258419e85e62646ce52c2486",
-  "generatedAt": "2026-12-03T02:09:02Z",
+  "revision": "ea7699ee22ad1b9475bf7d6f6a63fb410076cdd55588968893f3edc29b7aeb03",
+  "clientRevision": "ea7699ee22ad1b9475bf7d6f6a63fb410076cdd55588968893f3edc29b7aeb03",
+  "generatedAt": "2026-12-05T11:52:54Z",
   "packages": [
     {
       "coordinate": "shudnal-ConditionalConfigSync-1.0.11",
@@ -106,12 +106,12 @@
       "dependencies": []
     },
     {
-      "coordinate": "Vapok-ShieldMeBruh-2.1.9",
+      "coordinate": "Vapok-ShieldMeBruh-2.1.10",
       "namespace": "Vapok",
       "packageName": "ShieldMeBruh",
-      "versionNumber": "2.1.9",
-      "downloadUrl": "https://thunderstore.io/package/download/Vapok/ShieldMeBruh/2.1.9/",
-      "fileSize": 461958,
+      "versionNumber": "2.1.10",
+      "downloadUrl": "https://thunderstore.io/package/download/Vapok/ShieldMeBruh/2.1.10/",
+      "fileSize": 462090,
       "dependencies": [
         "denikson-BepInExPack_Valheim-5.4.2360",
         "ValheimModding-Jotunn-2.30.3",
@@ -119,12 +119,12 @@
       ]
     },
     {
-      "coordinate": "JereKuusela-Server_devcommands-1.117.0",
+      "coordinate": "JereKuusela-Server_devcommands-1.118.0",
       "namespace": "JereKuusela",
       "packageName": "Server_devcommands",
-      "versionNumber": "1.117.0",
-      "downloadUrl": "https://thunderstore.io/package/download/JereKuusela/Server_devcommands/1.117.0/",
-      "fileSize": 321322,
+      "versionNumber": "1.118.0",
+      "downloadUrl": "https://thunderstore.io/package/download/JereKuusela/Server_devcommands/1.118.0/",
+      "fileSize": 329471,
       "dependencies": [
         "denikson-BepInExPack_Valheim-5.4.2360"
       ]
